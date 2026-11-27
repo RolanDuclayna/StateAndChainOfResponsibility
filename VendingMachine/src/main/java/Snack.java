@@ -21,4 +21,12 @@ public class Snack {
     public int getQuantity() {
         return quantity;
     }
+
+    public boolean isAvailable() {
+        return quantity > 0;
+    }
+
+    public void decreaseQuantity() {
+        if (isAvailable()) quantity--;
+    }
 }

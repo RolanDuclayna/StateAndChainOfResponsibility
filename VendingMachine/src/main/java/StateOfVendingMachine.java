@@ -1,2 +1,6 @@
-public class StateOfVendingMachine {
+public interface StateOfVendingMachine {
+    void selectSnack(VendingMachine vendingMachine, String snackName);
+    void insertMoney(VendingMachine vendingMachine, double amount);
+    void dispenseSnack(VendingMachine vendingMachine);
+    void cancel(VendingMachine vendingMachine);
 }
